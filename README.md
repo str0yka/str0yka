@@ -8,8 +8,7 @@
 
 ### `~/projects`
 
-~/str0yka/[skills](https://github.com/str0yka/skills)\
-~/str0yka/[most-desktop](https://github.com/str0yka/most-desktop)
+[skills](https://github.com/str0yka/skills) · [most-desktop](https://github.com/str0yka/most-desktop)
 
 ### `~/links`
 

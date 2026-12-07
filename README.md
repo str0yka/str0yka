@@ -8,7 +8,8 @@
 
 ### `~/projects`
 
-something will grow here.
+1. [skills](https://github.com/str0yka/skills)
+2. [most-desktop](https://github.com/str0yka/most-desktop)
 
 ### `~/links`
 
